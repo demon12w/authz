@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Read(//c/Users/varun/.claude/projects/c--Users-varun-Downloads-class3-auuth/**)"
+    ]
+  }
+}
